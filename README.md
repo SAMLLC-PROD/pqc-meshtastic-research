@@ -26,7 +26,10 @@ simulator with tests.
 
 ## How it works
 
-Read **[THEORY-OF-OPERATIONS.md](THEORY-OF-OPERATIONS.md)** (two pages). In short:
+**New here, or not a crypto person? Start with [PLAIN-ENGLISH.md](PLAIN-ENGLISH.md)** (a one-page explainer for
+Meshtastic and LoRa hobbyists).
+
+For the technical version, read **[THEORY-OF-OPERATIONS.md](THEORY-OF-OPERATIONS.md)** (two pages). In short:
 
 1. **Sign rarely, MAC always, prove later (TESLA).** One ML-DSA-87 signature per sender per epoch; per-packet
    symmetric tags under delayed key disclosure. Packets verify after about 100 s on LONG_FAST, about 30 s on a 500 kHz
